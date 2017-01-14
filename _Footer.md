@@ -4,10 +4,10 @@
 
 Body
 {
-     "flavor_1" : int,
-     "flavor_2" : int,
-     "flavor_3" : int,
-     "flavor_4" : int,
+     1. "flavor_1" : int,
+     1. "flavor_2" : int,
+     1. "flavor_3" : int,
+     1. "flavor_4" : int,
 }
 
 > Response
